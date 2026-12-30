@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "zip": "ScreenLink-app-1.0.0.zip",
-  "sha256": "5115abef6870ff348ac9ef10692f0c46537b665df3a89b3efef1233b82d7c6aa",
-  "notes": "First version."
+  "version": "1.1.0",
+  "zip": "ScreenLink-app-1.1.0.zip",
+  "sha256": "83f96bf24d5f0d432119e6d59393b47f6d2d88691d83a19f73ee37469a6bc2bd",
+  "notes": "Remote control with a password, file transfer, copy and paste, and Tailscale support."
 }
